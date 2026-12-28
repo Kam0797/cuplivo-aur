@@ -9,7 +9,7 @@ url="https://github.com/cuplivo/cuplivo"
 license=('AGPL-3.0-only')
 depends=('gtk3' 'gst-plugins-base' 'libsecret' 'libkeybinder3' 'libayatana-appindicator' 'libayatana-indicator' 'ayatana-ido' 'hicolor-icon-theme')
 source=("https://github.com/cuplivo/cuplivo/releases/download/v$pkgver/Cuplivo_linux_$pkgver+$_pkgbuild-NoImpeller.tar.gz"
-        "cuplivo.desktop")
+        "https://raw.githubusercontent.com/kam0797/cuplivo-aur/main/cuplivo.desktop")
 sha256sums=('9bf6c6b32fefac61917ef13d5945ca1cb4c95ff3b5c2c217a57de56133886073'
             '683261f7ee6501266168f3db991b6a2613a9effc7d8ffa72d561bb3f5bca1362')
 
