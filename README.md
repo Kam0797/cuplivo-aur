@@ -2,6 +2,10 @@
 
 Cuplivo is a LLM chat client with P2P device sync and other cool features
 
+[Cuplivo project](https://github.com/cuplivo/cuplivo)
+
+[Kelivo project](https://github.com/Chevey339/kelivo)
+
 Arch users can install with one command:
 
 ```
