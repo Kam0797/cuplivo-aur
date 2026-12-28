@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Cuplivo
+Comment=LLM chat client
+Exec=/usr/bin/cuplivo
+Icon=cuplivo
+Terminal=false
+Type=Application
+Categories=Utility;
+StartupWMClass=cuplivo
