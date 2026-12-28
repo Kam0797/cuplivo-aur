@@ -1,4 +1,4 @@
-# Maintainer: Your Name <you@example.com>
+# Maintainer: Kam gv.kamal2003@gmail.com
 pkgname=cuplivo-bin
 pkgver=6.5.0
 _pkgbuild=20  # build suffix from release asset (6.5.0+20)
